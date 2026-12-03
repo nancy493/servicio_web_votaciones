@@ -1,0 +1,6 @@
+{
+  "alias": "Nancy Paola Martinez Tobon",
+  "proyecto": "Sistema de Votaciones",
+  "descripcion": "Aplicacion web para gestionar procesos electorales mediante control de sesiones y roles de usuario. Permite el registro de votantes con validacion de CURP y usuario unico, la administracion de partidos politicos y la emision de votos (incluyendo voto nulo), utilizando procedimientos almacenados y triggers en MySQL para automatizar el conteo de resultados.",
+  "tecnologias": ["HTML", "PHP", "MySQL"]
+}
